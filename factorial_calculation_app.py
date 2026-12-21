@@ -1,5 +1,5 @@
 import streamlit as st
-from factorial import fact
+from factorial import factorial as fact
 import os
 
 def load_users():
