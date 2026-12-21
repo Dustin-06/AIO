@@ -1,0 +1,12 @@
+# Môi trường ảo & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Cấu hình IDE
+.vscode/
+.DS_Store
+
+# Các tệp lớn và không cần thiết
+AIO_Exercise_Book_v2025.pdf
+[HINT]_score_analysis_app.py
